@@ -1,0 +1,112 @@
+:root {
+  --color-charcoal: #222222;
+  --color-orange: #ff6b00;
+  --color-white: #ffffff;
+  --color-muted: #f4f4f4;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-heading: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --spacing: 1rem;
+  --max-width: 1100px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-body);
+  line-height: 1.5;
+  color: var(--color-charcoal);
+  background-color: var(--color-white);
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--color-charcoal);
+  color: var(--color-white);
+}
+
+.site-header__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--spacing);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing);
+}
+
+.brand {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.enquire-button {
+  flex-shrink: 0;
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  background-color: var(--color-orange);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.enquire-button:hover,
+.enquire-button:focus {
+  background-color: var(--color-white);
+  color: var(--color-charcoal);
+}
+
+.enquire-button:focus-visible {
+  outline: 2px solid var(--color-orange);
+  outline-offset: 2px;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--spacing);
+}
+
+.site-footer {
+  background-color: var(--color-muted);
+  color: var(--color-charcoal);
+}
+
+.site-footer p {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--spacing);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+@media (min-width: 600px) {
+  :root {
+    --spacing: 1.5rem;
+  }
+
+  .brand {
+    font-size: 1.375rem;
+  }
+}
