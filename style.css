@@ -133,6 +133,89 @@ main {
   object-fit: cover;
 }
 
+.section-heading {
+  margin: 0 0 1rem;
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  line-height: 1.2;
+  color: var(--color-charcoal);
+}
+
+.courses,
+.how-it-works {
+  padding-block: var(--spacing);
+}
+
+.course-grid {
+  display: grid;
+  gap: var(--spacing);
+}
+
+.course-card {
+  padding: var(--spacing);
+  border-top: 4px solid var(--color-orange);
+  border-radius: 0.5rem;
+  background-color: var(--color-muted);
+}
+
+.course-card__title {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+}
+
+.course-card__text {
+  margin: 0 0 0.75rem;
+}
+
+.course-card__length {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.courses__note {
+  margin: 1rem 0;
+  font-size: 0.9375rem;
+}
+
+.steps {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+  counter-reset: step;
+}
+
+.steps__item {
+  position: relative;
+  padding-left: 2.5rem;
+  counter-increment: step;
+}
+
+.steps__item::before {
+  content: counter(step);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1.75rem;
+  height: 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: var(--color-orange);
+  color: var(--color-white);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.how-it-works__note {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+
 .site-footer {
   background-color: var(--color-muted);
   color: var(--color-charcoal);
@@ -153,6 +236,12 @@ main {
 
   .brand {
     font-size: 1.375rem;
+  }
+}
+
+@media (min-width: 700px) {
+  .course-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
