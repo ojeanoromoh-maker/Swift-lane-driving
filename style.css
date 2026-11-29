@@ -88,6 +88,51 @@ main {
   padding: var(--spacing);
 }
 
+.hero {
+  display: grid;
+  gap: var(--spacing);
+  padding-block: var(--spacing);
+}
+
+.hero__headline {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 5vw, 3rem);
+  line-height: 1.15;
+  color: var(--color-charcoal);
+}
+
+.hero__text {
+  max-width: 40ch;
+  margin: 0 0 1.5rem;
+  font-size: 1rem;
+}
+
+.hero__button {
+  font-size: 1.125rem;
+  padding: 0.875rem 1.5rem;
+}
+
+.hero__note {
+  margin: 0.75rem 0 0;
+  font-size: 0.8125rem;
+}
+
+.hero__media {
+  overflow: hidden;
+  border: 3px solid var(--color-orange);
+  border-radius: 0.5rem;
+  background-color: var(--color-charcoal);
+  aspect-ratio: 4 / 3;
+}
+
+.hero__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .site-footer {
   background-color: var(--color-muted);
   color: var(--color-charcoal);
@@ -108,5 +153,14 @@ main {
 
   .brand {
     font-size: 1.375rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 2.5rem;
+    padding-block: 2.5rem;
   }
 }
