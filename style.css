@@ -142,7 +142,8 @@ main {
 }
 
 .courses,
-.how-it-works {
+.how-it-works,
+.info-section {
   padding-block: var(--spacing);
 }
 
@@ -214,6 +215,19 @@ main {
 .how-it-works__note {
   margin: 0;
   font-size: 0.9375rem;
+}
+
+.info-section--muted {
+  background-color: var(--color-muted);
+}
+
+.info-section__text {
+  max-width: 60ch;
+  margin: 0 0 1rem;
+}
+
+.info-section__text:last-child {
+  margin-bottom: 0;
 }
 
 .site-footer {
