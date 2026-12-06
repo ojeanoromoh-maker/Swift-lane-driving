@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Private enquiry dashboard for Swift Lane Driving administrators.">
+  <title>Admin | Swift Lane Driving</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand brand-link" href="index.html">Swift Lane Driving</a>
+      <a class="enquire-button" href="index.html">Back to site</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="admin-auth" id="admin-login-view" aria-labelledby="admin-login-heading">
+      <h1 class="hero__headline" id="admin-login-heading">Admin sign in</h1>
+      <p class="hero__text">Sign in to view and manage website enquiries. There is no public registration.</p>
+
+      <form class="enquiry-form" id="admin-login-form" novalidate>
+        <div class="form-field">
+          <label for="admin-email-input">Email address</label>
+          <input id="admin-email-input" name="email" type="email" inputmode="email" autocomplete="username" maxlength="254" required>
+        </div>
+        <div class="form-field">
+          <label for="admin-password-input">Password</label>
+          <input id="admin-password-input" name="password" type="password" autocomplete="current-password" maxlength="200" required>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="enquire-button form-submit">Sign in</button>
+          <p class="form-status" id="admin-login-status" role="alert" aria-live="assertive"></p>
+        </div>
+      </form>
+    </section>
+
+    <section class="admin-dashboard" id="admin-dashboard-view" aria-labelledby="admin-dashboard-heading" hidden>
+      <div class="admin-toolbar">
+        <div>
+          <h1 class="hero__headline" id="admin-dashboard-heading">Enquiries</h1>
+          <p class="admin-session-note">Signed in as <strong id="admin-current-email"></strong></p>
+        </div>
+        <button type="button" class="enquire-button" id="admin-logout">Sign out</button>
+      </div>
+
+      <form class="admin-filters" id="admin-filters" role="search">
+        <div class="form-field">
+          <label for="admin-search">Search</label>
+          <input id="admin-search" type="search" placeholder="Name, email or phone" autocomplete="off">
+        </div>
+        <div class="form-field">
+          <label for="admin-status-filter">Status</label>
+          <select id="admin-status-filter">
+            <option value="all">All statuses</option>
+            <option value="new">New</option>
+            <option value="contacted">Contacted</option>
+            <option value="closed">Closed</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="admin-type-filter">Lesson type</label>
+          <select id="admin-type-filter">
+            <option value="all">All lesson types</option>
+            <option value="manual">Manual</option>
+            <option value="automatic">Automatic</option>
+          </select>
+        </div>
+      </form>
+
+      <p class="form-status" id="admin-status" role="status" aria-live="polite"></p>
+      <div class="admin-results" id="admin-results" aria-live="polite"></div>
+
+      <nav class="admin-pagination" id="admin-pagination" aria-label="Enquiry pages" hidden>
+        <button type="button" class="enquire-button" id="admin-prev">Previous</button>
+        <span id="admin-page-info"></span>
+        <button type="button" class="enquire-button" id="admin-next">Next</button>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__address">Swift Lane Driving, Airport Road, Benin City</p>
+      <p class="site-footer__note">Private administrator dashboard. Enquiry data is not public.</p>
+    </div>
+  </footer>
+
+  <script src="admin.js" defer></script>
+</body>
+</html>

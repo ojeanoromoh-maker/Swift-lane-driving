@@ -1,0 +1,16 @@
+{
+  "name": "swift-lane-driving",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "create-admin": "node scripts/create-admin.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
